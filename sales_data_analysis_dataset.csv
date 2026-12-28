@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Customer_ID,Region,Category,Product,Quantity,Unit_Price_INR,Discount_Rate,Sales_INR,Cost_INR,Profit_INR,Payment_Method
+ORD-0055,2025-01-01,Customer_009,South,Furniture,Study Table,6,8500,0.15,43350.0,35400,7950.0,Cash
+ORD-0150,2025-01-02,Customer_023,West,Office Supplies,Pen Set,3,180,0.1,486.0,225,261.0,UPI
+ORD-0372,2025-01-02,Customer_009,Central,Furniture,Office Chair,8,6500,0.1,46800.0,34400,12400.0,Net Banking
+ORD-0328,2025-01-03,Customer_014,North,Office Supplies,Printer Paper,6,320,0.1,1728.0,1260,468.0,UPI
+ORD-0039,2025-01-05,Customer_065,South,Office Supplies,Notebook,2,120,0.05,228.0,110,118.0,Credit Card
+ORD-0400,2025-01-07,Customer_050,North,Electronics,Wireless Mouse,8,650,0.1,4680.0,3040,1640.0,Credit Card
+ORD-0418,2025-01-07,Customer_052,South,Electronics,Keyboard,3,1200,0.05,3420.0,2160,1260.0,UPI
+ORD-0275,2025-01-08,Customer_023,Central,Furniture,Bookshelf,5,4200,0.05,19950.0,13750,6200.0,Net Banking
+ORD-0208,2025-01-09,Customer_055,West,Furniture,Study Table,3,8500,0.1,22950.0,17700,5250.0,Cash
+ORD-0175,2025-01-10,Customer_074,East,Office Supplies,Notebook,6,120,0.15,612.0,330,282.0,Net Banking
+ORD-0107,2025-01-11,Customer_061,Central,Furniture,Bookshelf,1,4200,0.05,3990.0,2750,1240.0,Net Banking
+ORD-0286,2025-01-12,Customer_075,West,Office Supplies,Desk Organizer,1,450,0.05,427.5,240,187.5,UPI
+ORD-0497,2025-01-12,Customer_005,East,Furniture,Study Table,2,8500,0.1,15300.0,11800,3500.0,Debit Card
+ORD-0226,2025-01-14,Customer_072,West,Furniture,Study Table,8,8500,0.15,57800.0,47200,10600.0,Debit Card
+ORD-0202,2025-01-14,Customer_031,East,Office Supplies,Notebook,7,120,0.1,756.0,385,371.0,UPI
+ORD-0072,2025-01-15,Customer_060,North,Office Supplies,Desk Organizer,7,450,0.05,2992.5,1680,1312.5,Cash
+ORD-0397,2025-01-16,Customer_034,Central,Office Supplies,Printer Paper,5,320,0.0,1600.0,1050,550.0,UPI
+ORD-0025,2025-01-17,Customer_063,North,Office Supplies,Notebook,4,120,0.1,432.0,220,212.0,Cash
+ORD-0470,2025-01-17,Customer_036,South,Office Supplies,Notebook,6,120,0.05,684.0,330,354.0,Net Banking
+ORD-0444,2025-01-18,Customer_014,West,Office Supplies,Notebook,6,120,0.1,648.0,330,318.0,Debit Card
+ORD-0401,2025-01-19,Customer_032,East,Furniture,Desk Lamp,4,1100,0.1,3960.0,2600,1360.0,Debit Card
+ORD-0214,2025-01-19,Customer_006,South,Office Supplies,Pen Set,1,180,0.05,171.0,75,96.0,Debit Card
+ORD-0046,2025-01-19,Customer_006,South,Office Supplies,Pen Set,7,180,0.05,1197.0,525,672.0,Debit Card
+ORD-0204,2025-01-20,Customer_058,Central,Office Supplies,Printer Paper,3,320,0.15,816.0,630,186.0,UPI
+ORD-0184,2025-01-20,Customer_012,Central,Electronics,Headphones,5,1800,0.0,9000.0,5500,3500.0,Cash
+ORD-0047,2025-01-21,Customer_046,Central,Office Supplies,Pen Set,4,180,0.0,720.0,300,420.0,Net Banking
+ORD-0081,2025-01-22,Customer_065,South,Office Supplies,Printer Paper,6,320,0.0,1920.0,1260,660.0,UPI
+ORD-0294,2025-01-23,Customer_008,North,Office Supplies,Printer Paper,4,320,0.05,1216.0,840,376.0,Cash
+ORD-0403,2025-01-24,Customer_040,South,Office Supplies,Notebook,8,120,0.1,864.0,440,424.0,UPI
+ORD-0143,2025-01-24,Customer_013,North,Electronics,Headphones,8,1800,0.0,14400.0,8800,5600.0,Cash
+ORD-0094,2025-01-24,Customer_014,West,Electronics,Headphones,3,1800,0.15,4590.0,3300,1290.0,Cash
+ORD-0216,2025-01-25,Customer_048,East,Furniture,Bookshelf,5,4200,0.0,21000.0,13750,7250.0,Net Banking
+ORD-0152,2025-01-27,Customer_061,East,Electronics,USB Hub,2,900,0.0,1800.0,1040,760.0,Debit Card
+ORD-0302,2025-01-27,Customer_025,Central,Office Supplies,Printer Paper,1,320,0.0,320.0,210,110.0,Cash
+ORD-0447,2025-01-28,Customer_053,Central,Electronics,Headphones,4,1800,0.05,6840.0,4400,2440.0,Cash
+ORD-0486,2025-01-28,Customer_065,West,Furniture,Office Chair,8,6500,0.05,49400.0,34400,15000.0,Net Banking
+ORD-0395,2025-01-29,Customer_018,West,Office Supplies,Pen Set,2,180,0.0,360.0,150,210.0,Credit Card
+ORD-0432,2025-01-29,Customer_001,South,Electronics,Keyboard,1,1200,0.15,1020.0,720,300.0,Cash
+ORD-0172,2025-01-29,Customer_018,South,Electronics,Keyboard,5,1200,0.05,5700.0,3600,2100.0,Debit Card
+ORD-0429,2025-01-29,Customer_023,North,Electronics,USB Hub,6,900,0.05,5130.0,3120,2010.0,Cash
+ORD-0011,2025-01-29,Customer_035,West,Electronics,Wireless Mouse,6,650,0.15,3315.0,2280,1035.0,Credit Card
+ORD-0394,2025-01-30,Customer_059,Central,Electronics,Wireless Mouse,7,650,0.0,4550.0,2660,1890.0,Cash
+ORD-0161,2025-01-31,Customer_046,East,Furniture,Bookshelf,2,4200,0.15,7140.0,5500,1640.0,UPI
+ORD-0147,2025-02-01,Customer_059,West,Office Supplies,Desk Organizer,4,450,0.0,1800.0,960,840.0,Credit Card
+ORD-0424,2025-02-01,Customer_054,North,Electronics,Headphones,7,1800,0.05,11970.0,7700,4270.0,Cash
+ORD-0283,2025-02-01,Customer_042,Central,Furniture,Study Table,3,8500,0.05,24225.0,17700,6525.0,Net Banking
+ORD-0069,2025-02-02,Customer_054,West,Office Supplies,Printer Paper,6,320,0.15,1632.0,1260,372.0,Credit Card
+ORD-0156,2025-02-03,Customer_077,Central,Electronics,Headphones,6,1800,0.15,9180.0,6600,2580.0,Debit Card
+ORD-0036,2025-02-04,Customer_073,North,Furniture,Study Table,7,8500,0.0,59500.0,41300,18200.0,Cash
+ORD-0008,2025-02-10,Customer_059,South,Electronics,Wireless Mouse,7,650,0.1,4095.0,2660,1435.0,Credit Card
+ORD-0205,2025-02-10,Customer_071,Central,Electronics,Headphones,4,1800,0.05,6840.0,4400,2440.0,Cash
+ORD-0331,2025-02-13,Customer_022,North,Furniture,Study Table,3,8500,0.15,21675.0,17700,3975.0,Debit Card
+ORD-0365,2025-02-14,Customer_076,South,Office Supplies,Notebook,4,120,0.05,456.0,220,236.0,Cash
+ORD-0450,2025-02-14,Customer_004,North,Office Supplies,Printer Paper,4,320,0.0,1280.0,840,440.0,Credit Card
+ORD-0384,2025-02-14,Customer_045,East,Electronics,Keyboard,2,1200,0.15,2040.0,1440,600.0,Debit Card
+ORD-0160,2025-02-16,Customer_048,North,Electronics,Wireless Mouse,7,650,0.0,4550.0,2660,1890.0,Cash
+ORD-0061,2025-02-17,Customer_019,West,Electronics,Headphones,4,1800,0.05,6840.0,4400,2440.0,UPI
+ORD-0027,2025-02-19,Customer_053,East,Furniture,Desk Lamp,6,1100,0.15,5610.0,3900,1710.0,UPI
+ORD-0462,2025-02-21,Customer_053,South,Electronics,Wireless Mouse,5,650,0.1,2925.0,1900,1025.0,Net Banking
+ORD-0381,2025-02-22,Customer_018,East,Electronics,Headphones,6,1800,0.1,9720.0,6600,3120.0,Credit Card
+ORD-0180,2025-02-22,Customer_078,North,Electronics,Headphones,4,1800,0.05,6840.0,4400,2440.0,UPI
+ORD-0042,2025-02-24,Customer_078,North,Furniture,Study Table,5,8500,0.1,38250.0,29500,8750.0,Debit Card
+ORD-0018,2025-02-24,Customer_048,North,Furniture,Bookshelf,4,4200,0.05,15960.0,11000,4960.0,Cash
+ORD-0273,2025-02-24,Customer_018,Central,Office Supplies,Desk Organizer,8,450,0.15,3060.0,1920,1140.0,Net Banking
+ORD-0141,2025-02-25,Customer_080,Central,Furniture,Study Table,8,8500,0.0,68000.0,47200,20800.0,Debit Card
+ORD-0388,2025-02-27,Customer_047,South,Electronics,USB Hub,2,900,0.0,1800.0,1040,760.0,Credit Card
+ORD-0103,2025-02-28,Customer_019,West,Furniture,Study Table,3,8500,0.1,22950.0,17700,5250.0,UPI
+ORD-0164,2025-02-28,Customer_078,South,Office Supplies,Pen Set,7,180,0.0,1260.0,525,735.0,UPI
+ORD-0111,2025-03-01,Customer_007,North,Office Supplies,Notebook,8,120,0.15,816.0,440,376.0,Cash
+ORD-0284,2025-03-01,Customer_066,East,Furniture,Study Table,8,8500,0.0,68000.0,47200,20800.0,UPI
+ORD-0304,2025-03-02,Customer_051,North,Furniture,Desk Lamp,4,1100,0.05,4180.0,2600,1580.0,Cash
+ORD-0021,2025-03-06,Customer_068,Central,Electronics,USB Hub,3,900,0.1,2430.0,1560,870.0,Net Banking
+ORD-0223,2025-03-06,Customer_050,Central,Electronics,Keyboard,6,1200,0.1,6480.0,4320,2160.0,UPI
+ORD-0420,2025-03-07,Customer_060,West,Electronics,Headphones,2,1800,0.0,3600.0,2200,1400.0,Credit Card
+ORD-0026,2025-03-09,Customer_053,North,Furniture,Desk Lamp,4,1100,0.15,3740.0,2600,1140.0,UPI
+ORD-0151,2025-03-09,Customer_003,North,Electronics,Headphones,4,1800,0.1,6480.0,4400,2080.0,Debit Card
+ORD-0379,2025-03-09,Customer_002,South,Furniture,Study Table,8,8500,0.0,68000.0,47200,20800.0,UPI
+ORD-0113,2025-03-09,Customer_004,Central,Office Supplies,Printer Paper,8,320,0.0,2560.0,1680,880.0,Credit Card
+ORD-0410,2025-03-10,Customer_056,North,Furniture,Desk Lamp,2,1100,0.0,2200.0,1300,900.0,Credit Card
+ORD-0336,2025-03-11,Customer_041,North,Office Supplies,Desk Organizer,4,450,0.15,1530.0,960,570.0,Net Banking
+ORD-0144,2025-03-11,Customer_076,North,Office Supplies,Printer Paper,6,320,0.15,1632.0,1260,372.0,Net Banking
+ORD-0228,2025-03-11,Customer_012,South,Electronics,USB Hub,3,900,0.15,2295.0,1560,735.0,Debit Card
+ORD-0225,2025-03-12,Customer_036,North,Furniture,Bookshelf,7,4200,0.1,26460.0,19250,7210.0,UPI
+ORD-0312,2025-03-12,Customer_002,North,Furniture,Study Table,2,8500,0.05,16150.0,11800,4350.0,Cash
+ORD-0385,2025-03-13,Customer_071,Central,Electronics,Headphones,2,1800,0.05,3420.0,2200,1220.0,Cash
+ORD-0370,2025-03-14,Customer_058,West,Furniture,Bookshelf,7,4200,0.15,24990.0,19250,5740.0,UPI
+ORD-0439,2025-03-14,Customer_041,North,Office Supplies,Notebook,4,120,0.1,432.0,220,212.0,UPI
+ORD-0406,2025-03-19,Customer_070,South,Electronics,USB Hub,1,900,0.05,855.0,520,335.0,UPI
+ORD-0097,2025-03-19,Customer_016,Central,Electronics,Headphones,2,1800,0.05,3420.0,2200,1220.0,Net Banking
+ORD-0281,2025-03-20,Customer_069,North,Office Supplies,Desk Organizer,7,450,0.15,2677.5,1680,997.5,Credit Card
+ORD-0163,2025-03-21,Customer_045,Central,Furniture,Desk Lamp,4,1100,0.0,4400.0,2600,1800.0,Debit Card
+ORD-0393,2025-03-21,Customer_040,East,Furniture,Bookshelf,7,4200,0.0,29400.0,19250,10150.0,Credit Card
+ORD-0399,2025-03-22,Customer_066,West,Office Supplies,Notebook,2,120,0.05,228.0,110,118.0,UPI
+ORD-0100,2025-03-22,Customer_001,East,Electronics,Keyboard,2,1200,0.05,2280.0,1440,840.0,Net Banking
+ORD-0196,2025-03-25,Customer_053,South,Electronics,Keyboard,8,1200,0.0,9600.0,5760,3840.0,Credit Card
+ORD-0322,2025-03-25,Customer_050,North,Furniture,Study Table,7,8500,0.1,53550.0,41300,12250.0,UPI
+ORD-0079,2025-03-25,Customer_074,East,Office Supplies,Notebook,1,120,0.1,108.0,55,53.0,Net Banking
+ORD-0032,2025-03-26,Customer_059,South,Office Supplies,Notebook,7,120,0.1,756.0,385,371.0,Net Banking
+ORD-0104,2025-03-26,Customer_060,South,Office Supplies,Desk Organizer,8,450,0.0,3600.0,1920,1680.0,Net Banking
+ORD-0361,2025-03-27,Customer_005,South,Electronics,Wireless Mouse,4,650,0.1,2340.0,1520,820.0,Credit Card
+ORD-0179,2025-03-28,Customer_045,North,Electronics,Wireless Mouse,4,650,0.1,2340.0,1520,820.0,Credit Card
+ORD-0445,2025-03-29,Customer_044,Central,Office Supplies,Pen Set,2,180,0.0,360.0,150,210.0,Cash
+ORD-0137,2025-03-31,Customer_022,South,Electronics,Keyboard,6,1200,0.1,6480.0,4320,2160.0,Net Banking
+ORD-0064,2025-04-01,Customer_016,East,Furniture,Desk Lamp,1,1100,0.05,1045.0,650,395.0,Credit Card
+ORD-0083,2025-04-01,Customer_056,Central,Furniture,Bookshelf,8,4200,0.15,28560.0,22000,6560.0,Debit Card
+ORD-0181,2025-04-01,Customer_073,Central,Furniture,Desk Lamp,8,1100,0.15,7480.0,5200,2280.0,Debit Card
+ORD-0321,2025-04-02,Customer_051,West,Office Supplies,Notebook,4,120,0.05,456.0,220,236.0,Debit Card
+ORD-0049,2025-04-02,Customer_035,North,Furniture,Bookshelf,7,4200,0.05,27930.0,19250,8680.0,UPI
+ORD-0165,2025-04-03,Customer_001,North,Office Supplies,Desk Organizer,6,450,0.1,2430.0,1440,990.0,Credit Card
+ORD-0074,2025-04-04,Customer_028,East,Electronics,Headphones,7,1800,0.1,11340.0,7700,3640.0,Debit Card
+ORD-0329,2025-04-06,Customer_004,West,Office Supplies,Printer Paper,7,320,0.0,2240.0,1470,770.0,Debit Card
+ORD-0387,2025-04-07,Customer_031,East,Furniture,Desk Lamp,5,1100,0.0,5500.0,3250,2250.0,Net Banking
+ORD-0496,2025-04-07,Customer_029,North,Electronics,USB Hub,1,900,0.05,855.0,520,335.0,Credit Card
+ORD-0482,2025-04-08,Customer_065,South,Office Supplies,Pen Set,8,180,0.1,1296.0,600,696.0,Credit Card
+ORD-0458,2025-04-09,Customer_056,North,Electronics,Wireless Mouse,7,650,0.0,4550.0,2660,1890.0,Credit Card
+ORD-0029,2025-04-09,Customer_024,South,Electronics,USB Hub,3,900,0.15,2295.0,1560,735.0,Net Banking
+ORD-0080,2025-04-12,Customer_077,West,Electronics,Keyboard,2,1200,0.1,2160.0,1440,720.0,Cash
+ORD-0077,2025-04-13,Customer_061,West,Electronics,Keyboard,4,1200,0.05,4560.0,2880,1680.0,Cash
+ORD-0433,2025-04-14,Customer_008,West,Electronics,Headphones,3,1800,0.1,4860.0,3300,1560.0,Credit Card
+ORD-0043,2025-04-15,Customer_007,West,Furniture,Bookshelf,8,4200,0.1,30240.0,22000,8240.0,Net Banking
+ORD-0347,2025-04-16,Customer_013,East,Furniture,Desk Lamp,6,1100,0.15,5610.0,3900,1710.0,Net Banking
+ORD-0293,2025-04-16,Customer_077,West,Electronics,Wireless Mouse,1,650,0.15,552.5,380,172.5,Credit Card
+ORD-0149,2025-04-16,Customer_043,North,Electronics,Keyboard,4,1200,0.05,4560.0,2880,1680.0,Cash
+ORD-0490,2025-04-18,Customer_017,Central,Electronics,Keyboard,8,1200,0.0,9600.0,5760,3840.0,Net Banking
+ORD-0022,2025-04-19,Customer_048,East,Furniture,Study Table,5,8500,0.15,36125.0,29500,6625.0,Cash
+ORD-0167,2025-04-21,Customer_021,South,Office Supplies,Printer Paper,8,320,0.1,2304.0,1680,624.0,Debit Card
+ORD-0092,2025-04-21,Customer_013,North,Furniture,Desk Lamp,5,1100,0.1,4950.0,3250,1700.0,Debit Card
+ORD-0373,2025-04-22,Customer_042,South,Office Supplies,Pen Set,8,180,0.1,1296.0,600,696.0,Debit Card
+ORD-0078,2025-04-22,Customer_078,Central,Office Supplies,Desk Organizer,6,450,0.05,2565.0,1440,1125.0,UPI
+ORD-0477,2025-04-22,Customer_001,Central,Office Supplies,Desk Organizer,7,450,0.0,3150.0,1680,1470.0,Debit Card
+ORD-0303,2025-04-22,Customer_002,North,Office Supplies,Pen Set,6,180,0.1,972.0,450,522.0,Credit Card
+ORD-0014,2025-04-23,Customer_015,North,Electronics,USB Hub,2,900,0.0,1800.0,1040,760.0,Credit Card
+ORD-0135,2025-04-23,Customer_013,West,Furniture,Study Table,5,8500,0.05,40375.0,29500,10875.0,Debit Card
+ORD-0089,2025-04-24,Customer_061,Central,Office Supplies,Pen Set,5,180,0.1,810.0,375,435.0,Cash
+ORD-0296,2025-04-24,Customer_072,Central,Office Supplies,Desk Organizer,5,450,0.0,2250.0,1200,1050.0,Credit Card
+ORD-0230,2025-04-25,Customer_064,West,Electronics,Keyboard,3,1200,0.05,3420.0,2160,1260.0,Debit Card
+ORD-0454,2025-04-26,Customer_011,South,Office Supplies,Notebook,3,120,0.0,360.0,165,195.0,Cash
+ORD-0051,2025-04-27,Customer_043,South,Electronics,Wireless Mouse,4,650,0.15,2210.0,1520,690.0,UPI
+ORD-0325,2025-04-27,Customer_075,East,Office Supplies,Printer Paper,7,320,0.05,2128.0,1470,658.0,UPI
+ORD-0093,2025-04-27,Customer_069,North,Office Supplies,Pen Set,5,180,0.0,900.0,375,525.0,Debit Card
+ORD-0271,2025-04-29,Customer_023,West,Furniture,Office Chair,3,6500,0.15,16575.0,12900,3675.0,Net Banking
+ORD-0091,2025-04-29,Customer_069,North,Electronics,Keyboard,6,1200,0.0,7200.0,4320,2880.0,Credit Card
+ORD-0412,2025-04-30,Customer_020,West,Electronics,Keyboard,3,1200,0.0,3600.0,2160,1440.0,Credit Card
+ORD-0003,2025-04-30,Customer_029,East,Furniture,Office Chair,4,6500,0.15,22100.0,17200,4900.0,Cash
+ORD-0031,2025-05-02,Customer_028,East,Electronics,USB Hub,8,900,0.15,6120.0,4160,1960.0,UPI
+ORD-0020,2025-05-03,Customer_063,West,Electronics,Keyboard,2,1200,0.0,2400.0,1440,960.0,Cash
+ORD-0038,2025-05-03,Customer_059,South,Office Supplies,Printer Paper,3,320,0.1,864.0,630,234.0,UPI
+ORD-0088,2025-05-04,Customer_003,West,Furniture,Desk Lamp,8,1100,0.15,7480.0,5200,2280.0,Debit Card
+ORD-0316,2025-05-04,Customer_051,West,Electronics,Headphones,6,1800,0.1,9720.0,6600,3120.0,Debit Card
+ORD-0268,2025-05-05,Customer_013,East,Electronics,Keyboard,4,1200,0.0,4800.0,2880,1920.0,Debit Card
+ORD-0010,2025-05-06,Customer_072,North,Electronics,USB Hub,7,900,0.1,5670.0,3640,2030.0,Debit Card
+ORD-0062,2025-05-06,Customer_074,North,Office Supplies,Notebook,8,120,0.15,816.0,440,376.0,Net Banking
+ORD-0244,2025-05-07,Customer_050,Central,Electronics,Wireless Mouse,1,650,0.1,585.0,380,205.0,Net Banking
+ORD-0425,2025-05-08,Customer_062,Central,Furniture,Office Chair,7,6500,0.1,40950.0,30100,10850.0,Net Banking
+ORD-0030,2025-05-08,Customer_070,West,Electronics,USB Hub,2,900,0.0,1800.0,1040,760.0,UPI
+ORD-0245,2025-05-08,Customer_021,East,Electronics,Headphones,6,1800,0.05,10260.0,6600,3660.0,Cash
+ORD-0377,2025-05-09,Customer_051,South,Electronics,Headphones,3,1800,0.0,5400.0,3300,2100.0,Credit Card
+ORD-0016,2025-05-09,Customer_044,West,Furniture,Office Chair,2,6500,0.1,11700.0,8600,3100.0,Debit Card
+ORD-0340,2025-05-10,Customer_010,East,Furniture,Study Table,7,8500,0.15,50575.0,41300,9275.0,Cash
+ORD-0211,2025-05-10,Customer_045,North,Furniture,Office Chair,6,6500,0.0,39000.0,25800,13200.0,UPI
+ORD-0344,2025-05-13,Customer_051,East,Electronics,Keyboard,8,1200,0.1,8640.0,5760,2880.0,Cash
+ORD-0227,2025-05-14,Customer_063,North,Furniture,Desk Lamp,4,1100,0.1,3960.0,2600,1360.0,UPI
+ORD-0013,2025-05-16,Customer_075,East,Electronics,Keyboard,5,1200,0.15,5100.0,3600,1500.0,Debit Card
+ORD-0006,2025-05-16,Customer_011,Central,Electronics,USB Hub,2,900,0.15,1530.0,1040,490.0,Debit Card
+ORD-0448,2025-05-16,Customer_013,West,Furniture,Bookshelf,5,4200,0.05,19950.0,13750,6200.0,Net Banking
+ORD-0257,2025-05-16,Customer_022,Central,Furniture,Study Table,1,8500,0.15,7225.0,5900,1325.0,Cash
+ORD-0249,2025-05-16,Customer_006,East,Furniture,Bookshelf,7,4200,0.1,26460.0,19250,7210.0,UPI
+ORD-0118,2025-05-17,Customer_020,East,Electronics,Headphones,5,1800,0.15,7650.0,5500,2150.0,Cash
+ORD-0218,2025-05-17,Customer_078,North,Electronics,USB Hub,2,900,0.15,1530.0,1040,490.0,Cash
+ORD-0278,2025-05-17,Customer_047,North,Office Supplies,Desk Organizer,1,450,0.1,405.0,240,165.0,UPI
+ORD-0368,2025-05-17,Customer_008,South,Furniture,Office Chair,3,6500,0.15,16575.0,12900,3675.0,Credit Card
+ORD-0467,2025-05-18,Customer_057,North,Furniture,Desk Lamp,2,1100,0.05,2090.0,1300,790.0,Net Banking
+ORD-0402,2025-05-19,Customer_023,North,Electronics,Headphones,2,1800,0.0,3600.0,2200,1400.0,Cash
+ORD-0274,2025-05-20,Customer_059,South,Electronics,Wireless Mouse,6,650,0.05,3705.0,2280,1425.0,Credit Card
+ORD-0105,2025-05-20,Customer_077,West,Furniture,Desk Lamp,8,1100,0.0,8800.0,5200,3600.0,Net Banking
+ORD-0183,2025-05-21,Customer_040,East,Furniture,Office Chair,6,6500,0.0,39000.0,25800,13200.0,Net Banking
+ORD-0067,2025-05-21,Customer_035,South,Office Supplies,Notebook,5,120,0.05,570.0,275,295.0,Debit Card
+ORD-0292,2025-05-22,Customer_079,West,Electronics,Wireless Mouse,1,650,0.15,552.5,380,172.5,Credit Card
+ORD-0044,2025-05-22,Customer_034,North,Electronics,Wireless Mouse,6,650,0.05,3705.0,2280,1425.0,Net Banking
+ORD-0479,2025-05-22,Customer_039,North,Furniture,Bookshelf,5,4200,0.1,18900.0,13750,5150.0,Credit Card
+ORD-0004,2025-05-23,Customer_036,North,Electronics,Keyboard,7,1200,0.1,7560.0,5040,2520.0,Credit Card
+ORD-0108,2025-05-23,Customer_061,South,Electronics,USB Hub,8,900,0.0,7200.0,4160,3040.0,Net Banking
+ORD-0052,2025-05-23,Customer_015,South,Office Supplies,Printer Paper,6,320,0.0,1920.0,1260,660.0,Credit Card
+ORD-0352,2025-05-23,Customer_047,South,Furniture,Office Chair,2,6500,0.05,12350.0,8600,3750.0,Credit Card
+ORD-0473,2025-05-26,Customer_074,North,Electronics,USB Hub,1,900,0.05,855.0,520,335.0,Credit Card
+ORD-0095,2025-05-26,Customer_024,West,Office Supplies,Printer Paper,8,320,0.1,2304.0,1680,624.0,Debit Card
+ORD-0162,2025-05-28,Customer_074,Central,Furniture,Bookshelf,6,4200,0.0,25200.0,16500,8700.0,Credit Card
+ORD-0295,2025-05-29,Customer_039,North,Electronics,Headphones,6,1800,0.05,10260.0,6600,3660.0,Cash
+ORD-0176,2025-05-29,Customer_022,Central,Electronics,USB Hub,1,900,0.1,810.0,520,290.0,Net Banking
+ORD-0411,2025-05-30,Customer_041,East,Office Supplies,Desk Organizer,7,450,0.1,2835.0,1680,1155.0,Debit Card
+ORD-0339,2025-05-30,Customer_018,South,Furniture,Office Chair,7,6500,0.15,38675.0,30100,8575.0,Credit Card
+ORD-0219,2025-05-31,Customer_038,South,Office Supplies,Notebook,2,120,0.1,216.0,110,106.0,Net Banking
+ORD-0138,2025-06-01,Customer_010,North,Furniture,Bookshelf,2,4200,0.15,7140.0,5500,1640.0,Credit Card
+ORD-0133,2025-06-01,Customer_036,West,Furniture,Bookshelf,1,4200,0.15,3570.0,2750,820.0,Cash
+ORD-0481,2025-06-01,Customer_005,Central,Office Supplies,Printer Paper,7,320,0.15,1904.0,1470,434.0,Cash
+ORD-0263,2025-06-02,Customer_063,South,Electronics,Headphones,5,1800,0.05,8550.0,5500,3050.0,Net Banking
+ORD-0255,2025-06-03,Customer_061,West,Furniture,Bookshelf,8,4200,0.1,30240.0,22000,8240.0,Debit Card
+ORD-0154,2025-06-04,Customer_052,East,Office Supplies,Notebook,1,120,0.15,102.0,55,47.0,UPI
+ORD-0332,2025-06-04,Customer_022,East,Office Supplies,Printer Paper,3,320,0.0,960.0,630,330.0,Debit Card
+ORD-0356,2025-06-06,Customer_066,East,Electronics,Keyboard,6,1200,0.05,6840.0,4320,2520.0,Net Banking
+ORD-0232,2025-06-08,Customer_074,West,Office Supplies,Printer Paper,7,320,0.15,1904.0,1470,434.0,Credit Card
+ORD-0192,2025-06-08,Customer_068,West,Furniture,Desk Lamp,6,1100,0.05,6270.0,3900,2370.0,Net Banking
+ORD-0259,2025-06-10,Customer_053,Central,Office Supplies,Pen Set,7,180,0.05,1197.0,525,672.0,Cash
+ORD-0242,2025-06-10,Customer_017,South,Furniture,Bookshelf,6,4200,0.15,21420.0,16500,4920.0,Cash
+ORD-0307,2025-06-10,Customer_003,South,Office Supplies,Notebook,4,120,0.05,456.0,220,236.0,Cash
+ORD-0159,2025-06-10,Customer_020,East,Office Supplies,Desk Organizer,5,450,0.1,2025.0,1200,825.0,UPI
+ORD-0056,2025-06-10,Customer_053,South,Furniture,Office Chair,5,6500,0.1,29250.0,21500,7750.0,Net Banking
+ORD-0233,2025-06-12,Customer_067,South,Furniture,Office Chair,8,6500,0.15,44200.0,34400,9800.0,Credit Card
+ORD-0430,2025-06-12,Customer_073,Central,Furniture,Bookshelf,1,4200,0.1,3780.0,2750,1030.0,Credit Card
+ORD-0337,2025-06-13,Customer_049,South,Office Supplies,Printer Paper,4,320,0.1,1152.0,840,312.0,Net Banking
+ORD-0298,2025-06-13,Customer_039,East,Furniture,Desk Lamp,7,1100,0.05,7315.0,4550,2765.0,Credit Card
+ORD-0348,2025-06-13,Customer_003,South,Electronics,Headphones,1,1800,0.0,1800.0,1100,700.0,UPI
+ORD-0305,2025-06-14,Customer_040,South,Office Supplies,Printer Paper,8,320,0.1,2304.0,1680,624.0,Debit Card
+ORD-0084,2025-06-15,Customer_032,East,Electronics,Wireless Mouse,5,650,0.15,2762.5,1900,862.5,Cash
+ORD-0106,2025-06-15,Customer_030,Central,Furniture,Bookshelf,1,4200,0.0,4200.0,2750,1450.0,Cash
+ORD-0127,2025-06-16,Customer_056,North,Electronics,Headphones,6,1800,0.1,9720.0,6600,3120.0,Credit Card
+ORD-0168,2025-06-16,Customer_021,Central,Furniture,Office Chair,1,6500,0.05,6175.0,4300,1875.0,UPI
+ORD-0173,2025-06-17,Customer_023,North,Electronics,Wireless Mouse,8,650,0.15,4420.0,3040,1380.0,Net Banking
+ORD-0122,2025-06-19,Customer_002,North,Electronics,USB Hub,2,900,0.15,1530.0,1040,490.0,Net Banking
+ORD-0256,2025-06-19,Customer_004,Central,Furniture,Office Chair,7,6500,0.1,40950.0,30100,10850.0,Net Banking
+ORD-0301,2025-06-19,Customer_012,Central,Furniture,Office Chair,8,6500,0.1,46800.0,34400,12400.0,Credit Card
+ORD-0489,2025-06-20,Customer_001,East,Furniture,Study Table,6,8500,0.0,51000.0,35400,15600.0,Debit Card
+ORD-0109,2025-06-20,Customer_053,East,Office Supplies,Notebook,3,120,0.1,324.0,165,159.0,Debit Card
+ORD-0407,2025-06-21,Customer_027,Central,Electronics,USB Hub,5,900,0.0,4500.0,2600,1900.0,Credit Card
+ORD-0238,2025-06-22,Customer_006,Central,Furniture,Office Chair,1,6500,0.0,6500.0,4300,2200.0,Debit Card
+ORD-0005,2025-06-22,Customer_046,South,Electronics,Wireless Mouse,7,650,0.0,4550.0,2660,1890.0,Cash
+ORD-0075,2025-06-22,Customer_011,East,Office Supplies,Desk Organizer,7,450,0.1,2835.0,1680,1155.0,UPI
+ORD-0252,2025-06-23,Customer_078,Central,Furniture,Bookshelf,3,4200,0.05,11970.0,8250,3720.0,Net Banking
+ORD-0189,2025-06-23,Customer_043,West,Furniture,Office Chair,6,6500,0.0,39000.0,25800,13200.0,Cash
+ORD-0324,2025-06-24,Customer_035,East,Furniture,Desk Lamp,6,1100,0.0,6600.0,3900,2700.0,Net Banking
+ORD-0426,2025-06-26,Customer_024,West,Furniture,Bookshelf,7,4200,0.1,26460.0,19250,7210.0,Debit Card
+ORD-0090,2025-06-26,Customer_035,South,Office Supplies,Desk Organizer,6,450,0.15,2295.0,1440,855.0,Debit Card
+ORD-0040,2025-06-28,Customer_021,East,Electronics,Keyboard,6,1200,0.1,6480.0,4320,2160.0,Cash
+ORD-0264,2025-06-28,Customer_074,Central,Furniture,Bookshelf,5,4200,0.0,21000.0,13750,7250.0,Net Banking
+ORD-0367,2025-06-29,Customer_038,South,Furniture,Bookshelf,3,4200,0.1,11340.0,8250,3090.0,Cash
+ORD-0383,2025-06-29,Customer_079,East,Furniture,Study Table,3,8500,0.15,21675.0,17700,3975.0,Credit Card
+ORD-0221,2025-06-30,Customer_010,East,Furniture,Desk Lamp,5,1100,0.0,5500.0,3250,2250.0,Debit Card
+ORD-0209,2025-06-30,Customer_068,South,Electronics,USB Hub,3,900,0.0,2700.0,1560,1140.0,UPI
+ORD-0422,2025-07-01,Customer_058,North,Electronics,Keyboard,5,1200,0.1,5400.0,3600,1800.0,UPI
+ORD-0262,2025-07-01,Customer_032,South,Furniture,Bookshelf,8,4200,0.05,31920.0,22000,9920.0,Cash
+ORD-0416,2025-07-02,Customer_023,West,Office Supplies,Notebook,5,120,0.1,540.0,275,265.0,Net Banking
+ORD-0112,2025-07-05,Customer_027,South,Furniture,Desk Lamp,8,1100,0.0,8800.0,5200,3600.0,Cash
+ORD-0338,2025-07-06,Customer_060,North,Electronics,Keyboard,3,1200,0.0,3600.0,2160,1440.0,Net Banking
+ORD-0009,2025-07-09,Customer_078,North,Office Supplies,Pen Set,5,180,0.0,900.0,375,525.0,Cash
+ORD-0453,2025-07-09,Customer_057,East,Electronics,USB Hub,1,900,0.1,810.0,520,290.0,Debit Card
+ORD-0200,2025-07-10,Customer_011,North,Furniture,Office Chair,2,6500,0.1,11700.0,8600,3100.0,Debit Card
+ORD-0203,2025-07-11,Customer_043,North,Electronics,Wireless Mouse,6,650,0.0,3900.0,2280,1620.0,Credit Card
+ORD-0289,2025-07-12,Customer_023,Central,Electronics,Keyboard,6,1200,0.0,7200.0,4320,2880.0,Net Banking
+ORD-0437,2025-07-13,Customer_001,Central,Office Supplies,Desk Organizer,3,450,0.05,1282.5,720,562.5,Net Banking
+ORD-0258,2025-07-14,Customer_025,West,Electronics,Keyboard,1,1200,0.0,1200.0,720,480.0,Net Banking
+ORD-0309,2025-07-14,Customer_033,East,Furniture,Study Table,8,8500,0.1,61200.0,47200,14000.0,Net Banking
+ORD-0050,2025-07-15,Customer_059,South,Electronics,USB Hub,4,900,0.05,3420.0,2080,1340.0,Debit Card
+ORD-0132,2025-07-16,Customer_074,South,Office Supplies,Notebook,4,120,0.15,408.0,220,188.0,Cash
+ORD-0494,2025-07-16,Customer_006,South,Furniture,Bookshelf,3,4200,0.0,12600.0,8250,4350.0,Debit Card
+ORD-0121,2025-07-17,Customer_017,Central,Furniture,Study Table,8,8500,0.0,68000.0,47200,20800.0,Cash
+ORD-0389,2025-07-18,Customer_061,West,Furniture,Desk Lamp,6,1100,0.05,6270.0,3900,2370.0,UPI
+ORD-0071,2025-07-19,Customer_035,East,Office Supplies,Pen Set,8,180,0.05,1368.0,600,768.0,Net Banking
+ORD-0354,2025-07-20,Customer_059,Central,Furniture,Office Chair,6,6500,0.1,35100.0,25800,9300.0,Credit Card
+ORD-0265,2025-07-22,Customer_037,West,Office Supplies,Pen Set,5,180,0.0,900.0,375,525.0,Debit Card
+ORD-0335,2025-07-22,Customer_043,East,Office Supplies,Printer Paper,6,320,0.15,1632.0,1260,372.0,Cash
+ORD-0178,2025-07-25,Customer_044,North,Furniture,Office Chair,7,6500,0.1,40950.0,30100,10850.0,Debit Card
+ORD-0469,2025-07-26,Customer_026,West,Electronics,Wireless Mouse,3,650,0.05,1852.5,1140,712.5,Credit Card
+ORD-0371,2025-07-26,Customer_063,South,Furniture,Bookshelf,6,4200,0.15,21420.0,16500,4920.0,Cash
+ORD-0318,2025-07-27,Customer_002,North,Office Supplies,Printer Paper,8,320,0.0,2560.0,1680,880.0,UPI
+ORD-0317,2025-07-27,Customer_011,West,Office Supplies,Pen Set,4,180,0.1,648.0,300,348.0,UPI
+ORD-0288,2025-07-29,Customer_049,East,Electronics,Keyboard,7,1200,0.1,7560.0,5040,2520.0,Net Banking
+ORD-0488,2025-07-29,Customer_024,West,Furniture,Desk Lamp,3,1100,0.1,2970.0,1950,1020.0,Net Banking
+ORD-0455,2025-07-31,Customer_067,East,Furniture,Study Table,1,8500,0.15,7225.0,5900,1325.0,Cash
+ORD-0170,2025-08-01,Customer_056,West,Office Supplies,Pen Set,2,180,0.1,324.0,150,174.0,Debit Card
+ORD-0346,2025-08-01,Customer_040,South,Electronics,Wireless Mouse,3,650,0.1,1755.0,1140,615.0,Net Banking
+ORD-0499,2025-08-02,Customer_061,North,Office Supplies,Printer Paper,2,320,0.1,576.0,420,156.0,Credit Card
+ORD-0207,2025-08-03,Customer_064,Central,Furniture,Desk Lamp,2,1100,0.0,2200.0,1300,900.0,Cash
+ORD-0408,2025-08-03,Customer_012,West,Office Supplies,Notebook,3,120,0.1,324.0,165,159.0,Credit Card
+ORD-0461,2025-08-03,Customer_073,Central,Electronics,USB Hub,3,900,0.05,2565.0,1560,1005.0,Cash
+ORD-0333,2025-08-04,Customer_033,North,Office Supplies,Printer Paper,2,320,0.1,576.0,420,156.0,Net Banking
+ORD-0070,2025-08-04,Customer_001,South,Office Supplies,Notebook,7,120,0.15,714.0,385,329.0,Debit Card
+ORD-0485,2025-08-04,Customer_060,West,Office Supplies,Desk Organizer,5,450,0.1,2025.0,1200,825.0,Net Banking
+ORD-0082,2025-08-04,Customer_059,North,Office Supplies,Notebook,7,120,0.1,756.0,385,371.0,Net Banking
+ORD-0206,2025-08-05,Customer_016,West,Electronics,Headphones,4,1800,0.1,6480.0,4400,2080.0,Credit Card
+ORD-0380,2025-08-05,Customer_030,East,Furniture,Study Table,8,8500,0.0,68000.0,47200,20800.0,UPI
+ORD-0287,2025-08-05,Customer_061,West,Office Supplies,Notebook,1,120,0.0,120.0,55,65.0,Debit Card
+ORD-0364,2025-08-06,Customer_058,South,Electronics,Keyboard,5,1200,0.0,6000.0,3600,2400.0,Debit Card
+ORD-0291,2025-08-06,Customer_059,South,Furniture,Desk Lamp,4,1100,0.05,4180.0,2600,1580.0,Credit Card
+ORD-0276,2025-08-07,Customer_013,North,Furniture,Bookshelf,2,4200,0.15,7140.0,5500,1640.0,Credit Card
+ORD-0099,2025-08-08,Customer_028,South,Office Supplies,Notebook,2,120,0.05,228.0,110,118.0,UPI
+ORD-0376,2025-08-08,Customer_036,West,Electronics,Keyboard,5,1200,0.05,5700.0,3600,2100.0,Debit Card
+ORD-0378,2025-08-08,Customer_028,East,Furniture,Office Chair,2,6500,0.0,13000.0,8600,4400.0,UPI
+ORD-0017,2025-08-11,Customer_065,North,Electronics,USB Hub,1,900,0.1,810.0,520,290.0,Cash
+ORD-0442,2025-08-13,Customer_064,East,Furniture,Desk Lamp,3,1100,0.15,2805.0,1950,855.0,Debit Card
+ORD-0217,2025-08-14,Customer_064,South,Office Supplies,Desk Organizer,3,450,0.15,1147.5,720,427.5,Cash
+ORD-0241,2025-08-14,Customer_044,Central,Office Supplies,Printer Paper,8,320,0.05,2432.0,1680,752.0,Credit Card
+ORD-0136,2025-08-14,Customer_038,South,Electronics,Headphones,3,1800,0.0,5400.0,3300,2100.0,Net Banking
+ORD-0266,2025-08-15,Customer_026,Central,Furniture,Bookshelf,8,4200,0.05,31920.0,22000,9920.0,Debit Card
+ORD-0131,2025-08-15,Customer_059,South,Office Supplies,Desk Organizer,7,450,0.1,2835.0,1680,1155.0,Credit Card
+ORD-0146,2025-08-16,Customer_048,Central,Office Supplies,Pen Set,6,180,0.0,1080.0,450,630.0,Debit Card
+ORD-0197,2025-08-16,Customer_069,North,Furniture,Bookshelf,8,4200,0.05,31920.0,22000,9920.0,Debit Card
+ORD-0472,2025-08-17,Customer_021,South,Electronics,USB Hub,6,900,0.1,4860.0,3120,1740.0,UPI
+ORD-0413,2025-08-19,Customer_069,South,Office Supplies,Desk Organizer,7,450,0.0,3150.0,1680,1470.0,Credit Card
+ORD-0201,2025-08-19,Customer_029,East,Furniture,Study Table,7,8500,0.0,59500.0,41300,18200.0,Debit Card
+ORD-0251,2025-08-19,Customer_013,East,Furniture,Bookshelf,2,4200,0.05,7980.0,5500,2480.0,Debit Card
+ORD-0158,2025-08-20,Customer_052,East,Electronics,USB Hub,6,900,0.15,4590.0,3120,1470.0,UPI
+ORD-0417,2025-08-20,Customer_014,North,Furniture,Study Table,2,8500,0.15,14450.0,11800,2650.0,UPI
+ORD-0414,2025-08-20,Customer_012,North,Office Supplies,Printer Paper,5,320,0.0,1600.0,1050,550.0,Debit Card
+ORD-0023,2025-08-20,Customer_044,West,Electronics,Keyboard,4,1200,0.0,4800.0,2880,1920.0,Cash
+ORD-0285,2025-08-21,Customer_072,East,Electronics,USB Hub,8,900,0.0,7200.0,4160,3040.0,Debit Card
+ORD-0157,2025-08-21,Customer_071,North,Furniture,Desk Lamp,2,1100,0.0,2200.0,1300,900.0,Net Banking
+ORD-0313,2025-08-22,Customer_003,West,Office Supplies,Notebook,8,120,0.15,816.0,440,376.0,Cash
+ORD-0254,2025-08-22,Customer_021,East,Electronics,Keyboard,6,1200,0.1,6480.0,4320,2160.0,Cash
+ORD-0495,2025-08-22,Customer_044,East,Furniture,Bookshelf,7,4200,0.05,27930.0,19250,8680.0,Debit Card
+ORD-0353,2025-08-23,Customer_077,East,Electronics,Headphones,8,1800,0.1,12960.0,8800,4160.0,Cash
+ORD-0247,2025-08-23,Customer_007,South,Electronics,Keyboard,6,1200,0.0,7200.0,4320,2880.0,Net Banking
+ORD-0310,2025-08-24,Customer_070,East,Electronics,Headphones,3,1800,0.05,5130.0,3300,1830.0,Credit Card
+ORD-0130,2025-08-24,Customer_070,North,Office Supplies,Notebook,8,120,0.1,864.0,440,424.0,UPI
+ORD-0115,2025-08-25,Customer_066,South,Electronics,Keyboard,8,1200,0.1,8640.0,5760,2880.0,Net Banking
+ORD-0350,2025-08-25,Customer_056,East,Electronics,USB Hub,3,900,0.05,2565.0,1560,1005.0,UPI
+ORD-0065,2025-08-26,Customer_071,East,Furniture,Bookshelf,8,4200,0.15,28560.0,22000,6560.0,Credit Card
+ORD-0246,2025-08-28,Customer_012,East,Office Supplies,Desk Organizer,8,450,0.0,3600.0,1920,1680.0,Cash
+ORD-0198,2025-08-29,Customer_037,East,Electronics,Headphones,8,1800,0.15,12240.0,8800,3440.0,Cash
+ORD-0269,2025-08-30,Customer_053,East,Electronics,Keyboard,1,1200,0.05,1140.0,720,420.0,Net Banking
+ORD-0260,2025-08-30,Customer_072,South,Furniture,Office Chair,3,6500,0.05,18525.0,12900,5625.0,Net Banking
+ORD-0060,2025-08-31,Customer_066,Central,Furniture,Study Table,2,8500,0.1,15300.0,11800,3500.0,Debit Card
+ORD-0475,2025-08-31,Customer_033,Central,Electronics,Keyboard,1,1200,0.05,1140.0,720,420.0,Debit Card
+ORD-0066,2025-09-01,Customer_067,East,Office Supplies,Desk Organizer,4,450,0.1,1620.0,960,660.0,Credit Card
+ORD-0320,2025-09-01,Customer_070,Central,Office Supplies,Notebook,2,120,0.1,216.0,110,106.0,UPI
+ORD-0465,2025-09-01,Customer_039,South,Office Supplies,Desk Organizer,1,450,0.1,405.0,240,165.0,Debit Card
+ORD-0096,2025-09-02,Customer_010,Central,Electronics,Wireless Mouse,7,650,0.15,3867.5,2660,1207.5,UPI
+ORD-0277,2025-09-02,Customer_050,North,Office Supplies,Pen Set,1,180,0.1,162.0,75,87.0,Net Banking
+ORD-0341,2025-09-03,Customer_047,Central,Furniture,Desk Lamp,7,1100,0.0,7700.0,4550,3150.0,Cash
+ORD-0240,2025-09-05,Customer_010,West,Electronics,USB Hub,5,900,0.15,3825.0,2600,1225.0,Credit Card
+ORD-0116,2025-09-05,Customer_050,North,Office Supplies,Pen Set,8,180,0.05,1368.0,600,768.0,Cash
+ORD-0119,2025-09-05,Customer_042,North,Office Supplies,Desk Organizer,7,450,0.15,2677.5,1680,997.5,Credit Card
+ORD-0446,2025-09-05,Customer_078,East,Furniture,Office Chair,7,6500,0.05,43225.0,30100,13125.0,Credit Card
+ORD-0194,2025-09-06,Customer_010,South,Electronics,Keyboard,3,1200,0.05,3420.0,2160,1260.0,UPI
+ORD-0468,2025-09-06,Customer_009,South,Furniture,Bookshelf,1,4200,0.05,3990.0,2750,1240.0,Cash
+ORD-0086,2025-09-07,Customer_036,Central,Electronics,Headphones,5,1800,0.1,8100.0,5500,2600.0,Debit Card
+ORD-0452,2025-09-08,Customer_024,South,Furniture,Bookshelf,2,4200,0.15,7140.0,5500,1640.0,Net Banking
+ORD-0466,2025-09-09,Customer_039,East,Furniture,Office Chair,4,6500,0.05,24700.0,17200,7500.0,Debit Card
+ORD-0155,2025-09-09,Customer_042,Central,Furniture,Desk Lamp,2,1100,0.0,2200.0,1300,900.0,Credit Card
+ORD-0272,2025-09-11,Customer_039,Central,Electronics,Headphones,1,1800,0.0,1800.0,1100,700.0,Cash
+ORD-0063,2025-09-11,Customer_014,East,Office Supplies,Pen Set,3,180,0.0,540.0,225,315.0,Credit Card
+ORD-0398,2025-09-12,Customer_073,North,Office Supplies,Desk Organizer,1,450,0.15,382.5,240,142.5,Debit Card
+ORD-0396,2025-09-12,Customer_017,South,Office Supplies,Desk Organizer,3,450,0.1,1215.0,720,495.0,UPI
+ORD-0319,2025-09-13,Customer_030,North,Office Supplies,Desk Organizer,2,450,0.0,900.0,480,420.0,Cash
+ORD-0323,2025-09-14,Customer_056,North,Furniture,Bookshelf,1,4200,0.0,4200.0,2750,1450.0,UPI
+ORD-0253,2025-09-14,Customer_043,East,Electronics,Wireless Mouse,1,650,0.05,617.5,380,237.5,Cash
+ORD-0315,2025-09-15,Customer_013,Central,Furniture,Desk Lamp,3,1100,0.0,3300.0,1950,1350.0,Credit Card
+ORD-0457,2025-09-15,Customer_023,North,Furniture,Study Table,2,8500,0.15,14450.0,11800,2650.0,Credit Card
+ORD-0035,2025-09-15,Customer_024,West,Furniture,Study Table,1,8500,0.0,8500.0,5900,2600.0,Cash
+ORD-0471,2025-09-16,Customer_048,East,Office Supplies,Notebook,1,120,0.05,114.0,55,59.0,Cash
+ORD-0187,2025-09-16,Customer_057,East,Furniture,Study Table,1,8500,0.05,8075.0,5900,2175.0,Cash
+ORD-0195,2025-09-17,Customer_077,East,Furniture,Office Chair,6,6500,0.05,37050.0,25800,11250.0,Credit Card
+ORD-0185,2025-09-17,Customer_074,North,Office Supplies,Printer Paper,1,320,0.15,272.0,210,62.0,Debit Card
+ORD-0391,2025-09-17,Customer_011,Central,Office Supplies,Printer Paper,7,320,0.15,1904.0,1470,434.0,Cash
+ORD-0117,2025-09-18,Customer_054,South,Furniture,Study Table,2,8500,0.1,15300.0,11800,3500.0,Cash
+ORD-0193,2025-09-18,Customer_024,North,Office Supplies,Notebook,6,120,0.1,648.0,330,318.0,Debit Card
+ORD-0222,2025-09-20,Customer_078,East,Furniture,Study Table,1,8500,0.05,8075.0,5900,2175.0,UPI
+ORD-0306,2025-09-20,Customer_041,North,Office Supplies,Printer Paper,2,320,0.15,544.0,420,124.0,Debit Card
+ORD-0153,2025-09-20,Customer_079,West,Furniture,Office Chair,8,6500,0.05,49400.0,34400,15000.0,Cash
+ORD-0215,2025-09-21,Customer_025,South,Office Supplies,Printer Paper,5,320,0.0,1600.0,1050,550.0,Debit Card
+ORD-0480,2025-09-22,Customer_018,West,Electronics,Wireless Mouse,7,650,0.1,4095.0,2660,1435.0,Net Banking
+ORD-0236,2025-09-23,Customer_071,South,Office Supplies,Notebook,5,120,0.05,570.0,275,295.0,Credit Card
+ORD-0235,2025-09-23,Customer_042,North,Electronics,Headphones,3,1800,0.05,5130.0,3300,1830.0,Debit Card
+ORD-0409,2025-09-24,Customer_075,West,Office Supplies,Desk Organizer,8,450,0.0,3600.0,1920,1680.0,Cash
+ORD-0188,2025-09-25,Customer_037,East,Furniture,Study Table,6,8500,0.1,45900.0,35400,10500.0,Net Banking
+ORD-0261,2025-09-27,Customer_069,South,Office Supplies,Desk Organizer,3,450,0.15,1147.5,720,427.5,Cash
+ORD-0210,2025-09-27,Customer_006,East,Furniture,Office Chair,7,6500,0.15,38675.0,30100,8575.0,Debit Card
+ORD-0290,2025-09-28,Customer_039,East,Electronics,Keyboard,1,1200,0.0,1200.0,720,480.0,Cash
+ORD-0199,2025-09-28,Customer_033,West,Office Supplies,Pen Set,4,180,0.05,684.0,300,384.0,Net Banking
+ORD-0487,2025-09-29,Customer_018,North,Office Supplies,Printer Paper,1,320,0.05,304.0,210,94.0,Debit Card
+ORD-0019,2025-09-29,Customer_015,South,Electronics,Headphones,8,1800,0.0,14400.0,8800,5600.0,Debit Card
+ORD-0128,2025-09-29,Customer_011,Central,Office Supplies,Pen Set,3,180,0.05,513.0,225,288.0,Net Banking
+ORD-0174,2025-09-30,Customer_051,West,Furniture,Study Table,6,8500,0.0,51000.0,35400,15600.0,Net Banking
+ORD-0498,2025-10-01,Customer_003,West,Furniture,Office Chair,1,6500,0.0,6500.0,4300,2200.0,UPI
+ORD-0073,2025-10-01,Customer_055,North,Electronics,USB Hub,1,900,0.0,900.0,520,380.0,Net Banking
+ORD-0492,2025-10-01,Customer_068,North,Electronics,Headphones,1,1800,0.1,1620.0,1100,520.0,UPI
+ORD-0140,2025-10-02,Customer_075,East,Electronics,USB Hub,6,900,0.1,4860.0,3120,1740.0,Debit Card
+ORD-0299,2025-10-03,Customer_019,East,Office Supplies,Pen Set,4,180,0.1,648.0,300,348.0,UPI
+ORD-0362,2025-10-03,Customer_071,Central,Office Supplies,Pen Set,8,180,0.15,1224.0,600,624.0,UPI
+ORD-0068,2025-10-04,Customer_050,North,Electronics,Keyboard,3,1200,0.05,3420.0,2160,1260.0,Credit Card
+ORD-0076,2025-10-04,Customer_006,West,Electronics,Headphones,4,1800,0.0,7200.0,4400,2800.0,Credit Card
+ORD-0311,2025-10-05,Customer_007,West,Furniture,Office Chair,1,6500,0.0,6500.0,4300,2200.0,Net Banking
+ORD-0443,2025-10-07,Customer_021,East,Office Supplies,Notebook,8,120,0.05,912.0,440,472.0,UPI
+ORD-0374,2025-10-08,Customer_007,West,Furniture,Study Table,8,8500,0.1,61200.0,47200,14000.0,UPI
+ORD-0314,2025-10-10,Customer_069,South,Office Supplies,Notebook,1,120,0.1,108.0,55,53.0,UPI
+ORD-0234,2025-10-10,Customer_065,West,Furniture,Study Table,3,8500,0.15,21675.0,17700,3975.0,UPI
+ORD-0045,2025-10-10,Customer_010,North,Furniture,Desk Lamp,1,1100,0.0,1100.0,650,450.0,Cash
+ORD-0460,2025-10-10,Customer_080,Central,Office Supplies,Desk Organizer,8,450,0.0,3600.0,1920,1680.0,Cash
+ORD-0404,2025-10-11,Customer_038,Central,Office Supplies,Notebook,6,120,0.05,684.0,330,354.0,Debit Card
+ORD-0024,2025-10-11,Customer_008,North,Electronics,Keyboard,1,1200,0.0,1200.0,720,480.0,UPI
+ORD-0330,2025-10-11,Customer_038,East,Electronics,Headphones,7,1800,0.0,12600.0,7700,4900.0,Net Banking
+ORD-0231,2025-10-11,Customer_079,West,Furniture,Bookshelf,8,4200,0.05,31920.0,22000,9920.0,UPI
+ORD-0358,2025-10-12,Customer_024,South,Electronics,USB Hub,5,900,0.05,4275.0,2600,1675.0,Net Banking
+ORD-0087,2025-10-12,Customer_053,East,Electronics,Keyboard,2,1200,0.05,2280.0,1440,840.0,Cash
+ORD-0484,2025-10-14,Customer_046,North,Electronics,Headphones,2,1800,0.05,3420.0,2200,1220.0,Debit Card
+ORD-0360,2025-10-15,Customer_054,East,Furniture,Desk Lamp,7,1100,0.15,6545.0,4550,1995.0,Net Banking
+ORD-0267,2025-10-15,Customer_079,Central,Furniture,Bookshelf,3,4200,0.0,12600.0,8250,4350.0,Credit Card
+ORD-0300,2025-10-15,Customer_032,South,Office Supplies,Printer Paper,3,320,0.15,816.0,630,186.0,Credit Card
+ORD-0243,2025-10-15,Customer_016,South,Electronics,Headphones,4,1800,0.15,6120.0,4400,1720.0,Net Banking
+ORD-0478,2025-10-15,Customer_062,West,Furniture,Bookshelf,5,4200,0.0,21000.0,13750,7250.0,Debit Card
+ORD-0343,2025-10-16,Customer_014,West,Furniture,Desk Lamp,6,1100,0.15,5610.0,3900,1710.0,UPI
+ORD-0431,2025-10-16,Customer_063,West,Electronics,USB Hub,5,900,0.05,4275.0,2600,1675.0,UPI
+ORD-0166,2025-10-17,Customer_004,West,Furniture,Desk Lamp,2,1100,0.05,2090.0,1300,790.0,Cash
+ORD-0012,2025-10-18,Customer_051,East,Furniture,Bookshelf,4,4200,0.15,14280.0,11000,3280.0,Credit Card
+ORD-0438,2025-10-18,Customer_073,West,Electronics,Keyboard,6,1200,0.05,6840.0,4320,2520.0,Net Banking
+ORD-0250,2025-10-19,Customer_010,East,Furniture,Study Table,6,8500,0.1,45900.0,35400,10500.0,Cash
+ORD-0058,2025-10-19,Customer_037,North,Office Supplies,Printer Paper,1,320,0.1,288.0,210,78.0,Net Banking
+ORD-0449,2025-10-20,Customer_047,West,Furniture,Desk Lamp,3,1100,0.0,3300.0,1950,1350.0,Net Banking
+ORD-0120,2025-10-20,Customer_041,East,Office Supplies,Pen Set,7,180,0.0,1260.0,525,735.0,Net Banking
+ORD-0421,2025-10-21,Customer_049,East,Office Supplies,Printer Paper,8,320,0.0,2560.0,1680,880.0,Credit Card
+ORD-0363,2025-10-21,Customer_057,Central,Electronics,Headphones,6,1800,0.0,10800.0,6600,4200.0,Credit Card
+ORD-0034,2025-10-24,Customer_007,Central,Furniture,Office Chair,6,6500,0.0,39000.0,25800,13200.0,Net Banking
+ORD-0059,2025-10-24,Customer_057,North,Furniture,Bookshelf,8,4200,0.15,28560.0,22000,6560.0,Cash
+ORD-0053,2025-10-25,Customer_045,South,Office Supplies,Notebook,2,120,0.15,204.0,110,94.0,Net Banking
+ORD-0212,2025-10-25,Customer_046,Central,Furniture,Bookshelf,3,4200,0.0,12600.0,8250,4350.0,Debit Card
+ORD-0419,2025-10-26,Customer_009,North,Furniture,Bookshelf,2,4200,0.0,8400.0,5500,2900.0,Net Banking
+ORD-0308,2025-10-27,Customer_026,South,Furniture,Desk Lamp,5,1100,0.05,5225.0,3250,1975.0,Credit Card
+ORD-0428,2025-10-27,Customer_031,South,Electronics,Keyboard,2,1200,0.05,2280.0,1440,840.0,Cash
+ORD-0390,2025-10-28,Customer_006,West,Electronics,Wireless Mouse,5,650,0.05,3087.5,1900,1187.5,Net Banking
+ORD-0435,2025-10-28,Customer_018,North,Electronics,Headphones,5,1800,0.1,8100.0,5500,2600.0,Net Banking
+ORD-0434,2025-10-28,Customer_010,South,Furniture,Study Table,2,8500,0.1,15300.0,11800,3500.0,Net Banking
+ORD-0037,2025-11-01,Customer_034,North,Electronics,Wireless Mouse,7,650,0.1,4095.0,2660,1435.0,Debit Card
+ORD-0334,2025-11-01,Customer_018,South,Furniture,Study Table,8,8500,0.0,68000.0,47200,20800.0,UPI
+ORD-0459,2025-11-01,Customer_050,Central,Office Supplies,Desk Organizer,2,450,0.0,900.0,480,420.0,Net Banking
+ORD-0357,2025-11-02,Customer_063,Central,Electronics,USB Hub,7,900,0.05,5985.0,3640,2345.0,Credit Card
+ORD-0427,2025-11-02,Customer_061,Central,Electronics,Wireless Mouse,5,650,0.0,3250.0,1900,1350.0,Debit Card
+ORD-0248,2025-11-02,Customer_014,East,Furniture,Desk Lamp,5,1100,0.0,5500.0,3250,2250.0,Credit Card
+ORD-0220,2025-11-05,Customer_045,East,Furniture,Desk Lamp,3,1100,0.15,2805.0,1950,855.0,UPI
+ORD-0186,2025-11-06,Customer_014,South,Office Supplies,Pen Set,1,180,0.15,153.0,75,78.0,UPI
+ORD-0224,2025-11-06,Customer_057,West,Electronics,USB Hub,6,900,0.1,4860.0,3120,1740.0,Cash
+ORD-0098,2025-11-07,Customer_057,South,Furniture,Study Table,7,8500,0.15,50575.0,41300,9275.0,Cash
+ORD-0054,2025-11-07,Customer_033,West,Furniture,Office Chair,7,6500,0.05,43225.0,30100,13125.0,Net Banking
+ORD-0386,2025-11-08,Customer_067,Central,Office Supplies,Notebook,5,120,0.05,570.0,275,295.0,Cash
+ORD-0142,2025-11-09,Customer_053,West,Electronics,Wireless Mouse,8,650,0.1,4680.0,3040,1640.0,Credit Card
+ORD-0085,2025-11-09,Customer_064,South,Furniture,Desk Lamp,6,1100,0.0,6600.0,3900,2700.0,Credit Card
+ORD-0423,2025-11-11,Customer_053,Central,Furniture,Study Table,5,8500,0.15,36125.0,29500,6625.0,Net Banking
+ORD-0351,2025-11-11,Customer_001,North,Electronics,USB Hub,7,900,0.15,5355.0,3640,1715.0,Credit Card
+ORD-0392,2025-11-12,Customer_011,Central,Electronics,Headphones,2,1800,0.1,3240.0,2200,1040.0,Credit Card
+ORD-0326,2025-11-13,Customer_035,North,Office Supplies,Pen Set,2,180,0.0,360.0,150,210.0,Net Banking
+ORD-0464,2025-11-13,Customer_043,North,Furniture,Desk Lamp,1,1100,0.15,935.0,650,285.0,UPI
+ORD-0125,2025-11-13,Customer_012,East,Electronics,Keyboard,5,1200,0.05,5700.0,3600,2100.0,UPI
+ORD-0048,2025-11-14,Customer_023,East,Furniture,Study Table,4,8500,0.05,32300.0,23600,8700.0,UPI
+ORD-0129,2025-11-14,Customer_030,East,Furniture,Study Table,8,8500,0.05,64600.0,47200,17400.0,Debit Card
+ORD-0359,2025-11-14,Customer_018,North,Electronics,Headphones,1,1800,0.15,1530.0,1100,430.0,Net Banking
+ORD-0405,2025-11-15,Customer_026,Central,Electronics,USB Hub,6,900,0.15,4590.0,3120,1470.0,Credit Card
+ORD-0375,2025-11-17,Customer_057,East,Office Supplies,Notebook,2,120,0.05,228.0,110,118.0,UPI
+ORD-0297,2025-11-17,Customer_045,East,Furniture,Desk Lamp,8,1100,0.0,8800.0,5200,3600.0,Cash
+ORD-0237,2025-11-17,Customer_022,Central,Office Supplies,Notebook,3,120,0.05,342.0,165,177.0,Cash
+ORD-0007,2025-11-18,Customer_006,North,Furniture,Bookshelf,4,4200,0.0,16800.0,11000,5800.0,Debit Card
+ORD-0182,2025-11-18,Customer_061,East,Office Supplies,Pen Set,8,180,0.0,1440.0,600,840.0,Debit Card
+ORD-0366,2025-11-20,Customer_027,West,Office Supplies,Pen Set,3,180,0.05,513.0,225,288.0,Cash
+ORD-0491,2025-11-21,Customer_050,West,Office Supplies,Printer Paper,7,320,0.15,1904.0,1470,434.0,UPI
+ORD-0126,2025-11-21,Customer_039,West,Furniture,Office Chair,8,6500,0.05,49400.0,34400,15000.0,UPI
+ORD-0342,2025-11-23,Customer_022,Central,Electronics,Wireless Mouse,4,650,0.1,2340.0,1520,820.0,UPI
+ORD-0451,2025-11-23,Customer_040,East,Office Supplies,Notebook,8,120,0.0,960.0,440,520.0,Net Banking
+ORD-0001,2025-11-24,Customer_029,North,Electronics,Wireless Mouse,5,650,0.05,3087.5,1900,1187.5,UPI
+ORD-0436,2025-11-24,Customer_029,Central,Office Supplies,Desk Organizer,3,450,0.1,1215.0,720,495.0,Credit Card
+ORD-0148,2025-11-25,Customer_032,North,Furniture,Office Chair,1,6500,0.1,5850.0,4300,1550.0,Cash
+ORD-0382,2025-11-25,Customer_079,North,Furniture,Study Table,2,8500,0.0,17000.0,11800,5200.0,Net Banking
+ORD-0213,2025-11-26,Customer_018,West,Electronics,USB Hub,8,900,0.05,6840.0,4160,2680.0,Net Banking
+ORD-0474,2025-11-28,Customer_066,West,Electronics,Keyboard,5,1200,0.15,5100.0,3600,1500.0,UPI
+ORD-0124,2025-11-29,Customer_063,Central,Electronics,Headphones,7,1800,0.1,11340.0,7700,3640.0,UPI
+ORD-0239,2025-11-30,Customer_070,South,Electronics,USB Hub,1,900,0.15,765.0,520,245.0,Debit Card
+ORD-0270,2025-11-30,Customer_008,West,Electronics,Headphones,6,1800,0.1,9720.0,6600,3120.0,Cash
+ORD-0123,2025-12-02,Customer_044,Central,Electronics,Wireless Mouse,8,650,0.1,4680.0,3040,1640.0,Net Banking
+ORD-0145,2025-12-02,Customer_005,South,Electronics,USB Hub,7,900,0.1,5670.0,3640,2030.0,Credit Card
+ORD-0463,2025-12-02,Customer_036,East,Office Supplies,Printer Paper,1,320,0.05,304.0,210,94.0,Credit Card
+ORD-0483,2025-12-03,Customer_061,North,Furniture,Study Table,5,8500,0.0,42500.0,29500,13000.0,Debit Card
+ORD-0191,2025-12-06,Customer_017,Central,Electronics,Headphones,5,1800,0.15,7650.0,5500,2150.0,UPI
+ORD-0110,2025-12-06,Customer_041,South,Office Supplies,Notebook,8,120,0.0,960.0,440,520.0,Debit Card
+ORD-0279,2025-12-08,Customer_052,Central,Electronics,USB Hub,5,900,0.05,4275.0,2600,1675.0,Debit Card
+ORD-0355,2025-12-11,Customer_041,West,Furniture,Bookshelf,2,4200,0.05,7980.0,5500,2480.0,Credit Card
+ORD-0028,2025-12-11,Customer_044,West,Furniture,Office Chair,1,6500,0.15,5525.0,4300,1225.0,Credit Card
+ORD-0169,2025-12-12,Customer_063,Central,Electronics,Headphones,8,1800,0.15,12240.0,8800,3440.0,Net Banking
+ORD-0139,2025-12-13,Customer_051,West,Furniture,Desk Lamp,6,1100,0.0,6600.0,3900,2700.0,Debit Card
+ORD-0493,2025-12-13,Customer_040,North,Electronics,Keyboard,4,1200,0.1,4320.0,2880,1440.0,UPI
+ORD-0349,2025-12-13,Customer_043,Central,Electronics,Keyboard,3,1200,0.05,3420.0,2160,1260.0,Net Banking
+ORD-0002,2025-12-13,Customer_004,West,Furniture,Office Chair,7,6500,0.0,45500.0,30100,15400.0,Credit Card
+ORD-0190,2025-12-14,Customer_043,West,Office Supplies,Desk Organizer,5,450,0.05,2137.5,1200,937.5,Cash
+ORD-0171,2025-12-14,Customer_029,East,Furniture,Desk Lamp,5,1100,0.0,5500.0,3250,2250.0,Cash
+ORD-0015,2025-12-15,Customer_077,East,Office Supplies,Notebook,7,120,0.15,714.0,385,329.0,Cash
+ORD-0282,2025-12-15,Customer_010,Central,Furniture,Office Chair,8,6500,0.1,46800.0,34400,12400.0,UPI
+ORD-0134,2025-12-18,Customer_030,Central,Furniture,Office Chair,8,6500,0.1,46800.0,34400,12400.0,Debit Card
+ORD-0456,2025-12-18,Customer_011,East,Office Supplies,Pen Set,8,180,0.1,1296.0,600,696.0,UPI
+ORD-0101,2025-12-19,Customer_030,South,Furniture,Desk Lamp,5,1100,0.0,5500.0,3250,2250.0,Debit Card
+ORD-0177,2025-12-20,Customer_032,East,Office Supplies,Notebook,7,120,0.0,840.0,385,455.0,Cash
+ORD-0280,2025-12-20,Customer_029,North,Electronics,Headphones,6,1800,0.05,10260.0,6600,3660.0,Net Banking
+ORD-0345,2025-12-20,Customer_062,West,Furniture,Study Table,6,8500,0.0,51000.0,35400,15600.0,Debit Card
+ORD-0441,2025-12-21,Customer_001,West,Electronics,Headphones,5,1800,0.0,9000.0,5500,3500.0,Net Banking
+ORD-0500,2025-12-22,Customer_013,Central,Furniture,Office Chair,5,6500,0.15,27625.0,21500,6125.0,Debit Card
+ORD-0057,2025-12-23,Customer_049,North,Office Supplies,Pen Set,4,180,0.15,612.0,300,312.0,Cash
+ORD-0033,2025-12-23,Customer_038,North,Furniture,Desk Lamp,3,1100,0.05,3135.0,1950,1185.0,UPI
+ORD-0102,2025-12-26,Customer_076,North,Office Supplies,Notebook,4,120,0.1,432.0,220,212.0,Net Banking
+ORD-0369,2025-12-26,Customer_032,East,Electronics,Keyboard,3,1200,0.1,3240.0,2160,1080.0,Net Banking
+ORD-0041,2025-12-27,Customer_018,South,Office Supplies,Notebook,5,120,0.0,600.0,275,325.0,UPI
+ORD-0415,2025-12-27,Customer_019,West,Furniture,Office Chair,4,6500,0.1,23400.0,17200,6200.0,Credit Card
+ORD-0440,2025-12-29,Customer_034,North,Furniture,Bookshelf,8,4200,0.0,33600.0,22000,11600.0,Credit Card
+ORD-0229,2025-12-30,Customer_023,South,Electronics,Headphones,5,1800,0.05,8550.0,5500,3050.0,Cash
+ORD-0114,2025-12-30,Customer_012,North,Electronics,Headphones,1,1800,0.15,1530.0,1100,430.0,UPI
+ORD-0476,2025-12-31,Customer_045,East,Furniture,Bookshelf,7,4200,0.15,24990.0,19250,5740.0,Debit Card
+ORD-0327,2025-12-31,Customer_047,West,Furniture,Study Table,7,8500,0.1,53550.0,41300,12250.0,UPI
